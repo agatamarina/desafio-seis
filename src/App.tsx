@@ -14,7 +14,7 @@ export default function App() {
       </div>
       <div className="plano">
         <h2>Pro</h2>
-        <p>R$ 59/mês</p>
+        <p className="preco">R$ 59/mês</p>
         <ul>
           <li>5 usuários</li>
           <li>Suporte premium</li>
